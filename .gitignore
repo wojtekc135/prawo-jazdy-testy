@@ -1,0 +1,7 @@
+imported.xlsx
+__pycache__/
+*.pyc
+
+# Nie publikuj filmów z folderu media
+/media/*
+!/media/README.txt

@@ -1,0 +1,152 @@
+[
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Znaki ostrzegawcze",
+    "referenceCount": 111
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Znaki zakazu, nakazu",
+    "referenceCount": 127
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Znaki informacyjne, kierunku i miejscowości, uzupełniające",
+    "referenceCount": 131
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Znaki drogowe poziome",
+    "referenceCount": 129
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Sygnały świetlne, sygnały dawane przez kierującego ruchem",
+    "referenceCount": 79
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Włączanie się do ruchu, skrzyżowania równorzędne",
+    "referenceCount": 77
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Skrzyżowania ze znakami określającymi pierwszeństwo przejazdu",
+    "referenceCount": 108
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Skrzyżowania z sygnalizacją świetlną",
+    "referenceCount": 85
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Skrzyżowania lub przejścia dla pieszych z kierujących ruchem, miejsca przystanków komunikacji publicznej",
+    "referenceCount": 30
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Pozycja pojazdu na drodze, wjazd i zjazd ze skrzyżowania, zatrzymanie i postój",
+    "referenceCount": 95
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Zmiana pasa ruchu, zmiana kierunku jazdy",
+    "referenceCount": 109
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Wyprzedzanie",
+    "referenceCount": 105
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Omijanie, wymijanie, cofanie",
+    "referenceCount": 55
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Używanie świateł zewnętrznych i sygnałów pojazdu",
+    "referenceCount": 58
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Znaczenie zachowania szczególnej ostrożności w stosunku do innych użytkowników drogi, wysiadanie z pojazdu, zabezpieczenie pojazdu",
+    "referenceCount": 67
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Zachowanie wobec pieszego, wobec osoby o ograniczonej możliwości poruszania się",
+    "referenceCount": 65
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Zachowanie wobec rowerzysty i dzieci",
+    "referenceCount": 34
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Zachowanie na przejazdach kolejowych i tramwajowych",
+    "referenceCount": 67
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Ogólne zasady określające zachowanie kierowcy w momencie awarii lub wypadku, udzielanie pierwszej pomocy przedmedycznej",
+    "referenceCount": 58
+  },
+  {
+    "scope": "PODSTAWOWY",
+    "name": "Spostrzeganie, ocena sytuacji i podejmowanie decyzji, szczególnie w zakresie czasu reakcji oraz zmian w zachowaniu za kierownicą, spowodowanych wpływem alkoholu, leków i produktów leczniczych, stanem świadomości i zmęczeniem",
+    "referenceCount": 29
+  },
+  {
+    "scope": "SPECJALISTYCZNY",
+    "name": "Dopuszczalne prędkości pojazdu, ograniczenia",
+    "referenceCount": 38
+  },
+  {
+    "scope": "SPECJALISTYCZNY",
+    "name": "Wyposażenie pojazdu związane z bezpieczeństwem, korzystanie z pasów, zagłówków i fotelików",
+    "referenceCount": 28
+  },
+  {
+    "scope": "SPECJALISTYCZNY",
+    "name": "Odstępy i hamowanie pojazdu",
+    "referenceCount": 48
+  },
+  {
+    "scope": "SPECJALISTYCZNY",
+    "name": "Czynniki ryzyka związane z różnymi warunkami drogowymi, w szczególności ze zmianą tych warunków w zależności od pogody i pory dnia lub nocy, właściwości różnych typów dróg i związane z tym obowiązujące wymagania",
+    "referenceCount": 37
+  },
+  {
+    "scope": "SPECJALISTYCZNY",
+    "name": "Różne pola widzenia kierowców",
+    "referenceCount": 24
+  },
+  {
+    "scope": "SPECJALISTYCZNY",
+    "name": "Technika kierowania pojazdem",
+    "referenceCount": 23
+  },
+  {
+    "scope": "SPECJALISTYCZNY",
+    "name": "Czynniki bezpieczeństwa odnoszące się do pojazdu, ładunku i przewożonych osób",
+    "referenceCount": 79
+  },
+  {
+    "scope": "SPECJALISTYCZNY",
+    "name": "Obowiązki właściciela/posiadacza pojazdu, ubezpieczenia, wymagane dokumenty",
+    "referenceCount": 28
+  },
+  {
+    "scope": "SPECJALISTYCZNY",
+    "name": "Aspekty mechaniczne związane z zachowaniem bezpieczeństwa na drodze",
+    "referenceCount": 59
+  },
+  {
+    "scope": "SPECJALISTYCZNY",
+    "name": "Akcje ratunkowe",
+    "referenceCount": 27
+  }
+]
